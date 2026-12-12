@@ -1,0 +1,54 @@
+{
+  "version": "training_protocol_v3",
+  "deepctr_commit": "9eccef78e5810c61d6a04ddc7d96279e3db9c970",
+  "train_cutoff": 975768738,
+  "validation_cutoff": 978133367,
+  "positive_threshold": 4,
+  "negative_count": 4,
+  "negative_seed": 2026,
+  "history_length": 100,
+  "models": [
+    "deepfm",
+    "dcn_m",
+    "din"
+  ],
+  "embedding_dims": [
+    32,
+    64
+  ],
+  "dnn_hidden_units_grid": [
+    [
+      128,
+      64
+    ],
+    [
+      256,
+      128
+    ]
+  ],
+  "dropout": 0.1,
+  "init_std": 0.0001,
+  "global_batch_size": 1024,
+  "max_epochs": 30,
+  "patience": 3,
+  "min_delta": 0.0001,
+  "learning_rates": [
+    0.0003,
+    0.001,
+    0.003
+  ],
+  "embedding_l2": [
+    0.0,
+    1e-05
+  ],
+  "training_seeds": [
+    101,
+    202,
+    303
+  ],
+  "min_train_positives": 5,
+  "top_k": 10,
+  "candidate_count": 200,
+  "precision": "float32",
+  "parallel_backend": "DataParallel"
+}
